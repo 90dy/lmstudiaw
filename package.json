@@ -1,0 +1,20 @@
+{
+  "name": "lms-plugin-agent",
+  "version": "0.1.0",
+  "description": "State-of-the-art agent for LM Studio: slash commands, skills, subagents, todos, memory, computer-use, web search. Claude Code + Perplexity Computer style.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "lms dev",
+    "push": "lms push"
+  },
+  "author": "90dy",
+  "license": "MIT",
+  "dependencies": {
+    "@lmstudio/sdk": "^1.4.0",
+    "typescript": "5.4",
+    "zod": "3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.8"
+  }
+}
